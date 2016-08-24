@@ -1,5 +1,8 @@
 Welcome to the BaseAndroid wiki!
 
+MVP-Clean
+* http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/
+
 To read about save presenter state on orientation change with Loaders:
 * https://medium.com/@czyrux/presenter-surviving-orientation-changes-with-loaders-6da6d86ffbbf#.s9f3o6td3
 * https://medium.com/google-developers/making-loading-data-on-android-lifecycle-aware-897e12760832#.duvrv3cz5

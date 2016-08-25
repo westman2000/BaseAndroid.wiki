@@ -20,3 +20,6 @@ View lifecycle:
 
 Best Android Gists
 * https://github.com/lopspower/BestAndroidGists
+
+Material Design showcase:
+* https://github.com/nickbutcher/plaid

@@ -10,9 +10,9 @@ To read about save presenter state on orientation change with Loaders:
 
 A collection of samples to discuss and showcase different architectural tools and patterns for Android apps:
 * https://github.com/googlesamples/android-architecture
+* [CodePath Android Cliffnotes](https://guides.codepath.com/android)
 
 Complete Android Fragment & Activity Lifecycle
-
 * https://github.com/xxv/android-lifecycle
 
 View lifecycle:
@@ -23,3 +23,6 @@ Best Android Gists
 
 Material Design showcase:
 * https://github.com/nickbutcher/plaid
+
+RxJava Articles
+* [Learning RxJava for Android by example](https://github.com/kaushikgopal/RxJava-Android-Samples)

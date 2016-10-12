@@ -1,5 +1,9 @@
 Welcome to the BaseAndroid wiki!
 
+### Google Java Style Guide
+
+https://google.github.io/styleguide/javaguide.html
+
 MVP-Clean
 * http://fernandocejas.com/2014/09/03/architecting-android-the-clean-way/
 

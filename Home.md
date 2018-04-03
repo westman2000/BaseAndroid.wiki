@@ -28,9 +28,15 @@ Best Android Topics
 
 Material Design showcase:
 * https://github.com/nickbutcher/plaid
+
+![Plaid](https://github.com/nickbutcher/plaid/blob/master/screenshots/plaid_demo.gif)
+
 * https://github.com/saulmm/From-design-to-Android-part1
 * https://github.com/saulmm/From-design-to-Android-part2
+
 * https://github.com/andremion/Music-Player
+
+![Transition by Anish Chandran](https://raw.githubusercontent.com/andremion/Music-Player/master/art/music_player_concept_cropped.gif)
 
 RxJava Articles
 * [Learning RxJava for Android by example](https://github.com/kaushikgopal/RxJava-Android-Samples)

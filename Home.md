@@ -30,6 +30,7 @@ Material Design showcase:
 * https://github.com/nickbutcher/plaid
 * https://github.com/saulmm/From-design-to-Android-part1
 * https://github.com/saulmm/From-design-to-Android-part2
+* https://github.com/andremion/Music-Player
 
 RxJava Articles
 * [Learning RxJava for Android by example](https://github.com/kaushikgopal/RxJava-Android-Samples)

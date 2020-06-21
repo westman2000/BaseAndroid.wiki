@@ -1,5 +1,9 @@
 Welcome to the BaseAndroid wiki!
 
+### ## # Design Patterns In Kotlin
+
+* https://github.com/dbacinski/Design-Patterns-In-Kotlin
+
 ### Google Java Style Guide
 
 https://google.github.io/styleguide/javaguide.html
